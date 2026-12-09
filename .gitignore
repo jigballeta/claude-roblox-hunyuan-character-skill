@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.skill

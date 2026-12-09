@@ -1,0 +1,28 @@
+{
+  "_comment": "THE COLLECTOR part split for .agents/skills/roblox-hunyuan-character/scripts/project_parts.py. Regions are studs in the CLEANED model (assets/blender/collector_hunyuan_clean.blend: front -Y, floor z=0, 10.2 tall; the skin step later shifts it +0.4 Y). Names carry the AssetLoader.applyEntityMaterials keywords (crimson / chain / boot / crate / skin; the rest are Fabric).",
+  "reference": "assets/reference/collector_concept_sheet.webp",
+  "views": {
+    "front": {"crop": [30, 575, 300, 925]},
+    "right": {"crop": [540, 575, 790, 925]},
+    "back": {"crop": [770, 575, 1025, 925]},
+    "left": {"crop": [1005, 575, 1260, 925]}
+  },
+  "base_colors": [[42, 40, 44], [70, 68, 72]],
+  "smooth_passes": 3,
+  "parts": [
+    {"name": "CollectorCrimsonRelics", "region": {"y": [0.65, 9], "z": [5.4, 11]}, "color": [200, 40, 50], "tol": 95, "display": [235, 40, 60]},
+    {"name": "CollectorCratePlanks", "region": {"y": [0.65, 9], "z": [5.4, 11]}, "display": [120, 75, 45]},
+    {"name": "CollectorCrimsonFace", "region": {"x": [-0.85, 0.85], "y": [-2.05, -1.0], "z": [8.35, 9.45]}, "facing": [0, -1, 0, 0.2], "display": [255, 30, 50]},
+    {"name": "CollectorSkinHands", "region": {"ax": [1.95, 9], "z": [2.9, 4.75]}, "display": [150, 150, 165]},
+    {"name": "CollectorRustedChains", "raised": 0.025, "radius": 0.24, "mirror_x": true, "display": [150, 72, 38],
+     "_path": "traced on the measure grids (x, z studs): chest V from the hood sides to the sternum, chest wrap z 6.3, waist wrap z 5.1, hanging end, wrist cuffs, ankle wraps",
+     "path": [[[-1.44, 8.7], [-1.44, 8.0], [-1.15, 7.26], [-0.79, 6.68], [-0.14, 6.39], [0.0, 6.37]],
+              {"pts": [[-1.3, 6.3], [0.0, 6.3]], "y": [-9, -0.4]}, [[-1.95, 5.1], [0.0, 5.1]],
+              {"pts": [[0.82, 5.0], [0.78, 3.0]], "mirror": false, "y": [-9, -0.4]},
+              [[-3.35, 5.2], [-1.95, 5.2]], [[-1.75, 1.15], [-0.35, 1.15]]]},
+    {"name": "CollectorBoots", "region": {"z": [-1, 1.75]}, "display": [70, 50, 40]},
+    {"name": "CollectorHood", "region": {"ax": [0, 1.9], "z": [8.0, 11]}, "display": [70, 70, 90]},
+    {"name": "CollectorMantle", "region": {"z": [6.3, 8.2]}, "display": [90, 80, 110]},
+    {"name": "CollectorCloth", "display": [55, 55, 62]}
+  ]
+}
